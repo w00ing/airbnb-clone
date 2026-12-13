@@ -18,5 +18,10 @@
     "gulp-sass": "^4.1.0",
     "node-sass": "^4.14.1",
     "tailwindcss": "^1.7.3"
+  },
+  "overrides": {
+    "node-sass": {
+      "cross-spawn": "7.1.1"
+    }
   }
 }
